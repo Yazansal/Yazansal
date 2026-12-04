@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 
 const { GITHUB_TOKEN, PROFILE_LOGIN, LIGHTHOUSE_REPORT } = process.env;
 if (!GITHUB_TOKEN || !PROFILE_LOGIN) {
@@ -247,18 +247,14 @@ function habits(theme) {
 let scores;
 let auditDate;
 if (LIGHTHOUSE_REPORT) {
-  try {
-    const report = JSON.parse(await readFile(LIGHTHOUSE_REPORT, 'utf8'));
-    const categories = [
-      ['Performance', 'performance'], ['Accessibility', 'accessibility'],
-      ['Best practices', 'best-practices'], ['SEO', 'seo'],
-    ];
-    if (!report.runtimeError && categories.every(([, key]) => Number.isFinite(report.categories?.[key]?.score))) {
-      scores = categories.map(([label, key]) => [label, Math.round(report.categories[key].score * 100)]);
-      auditDate = report.fetchTime?.slice(0, 10);
-    }
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw error;
+  const report = JSON.parse(LIGHTHOUSE_REPORT);
+  const categories = [
+    ['Performance', 'performance'], ['Accessibility', 'accessibility'],
+    ['Best practices', 'best-practices'], ['SEO', 'seo'],
+  ];
+  if (categories.every(([, key]) => Number.isFinite(report.categories?.[key]?.score))) {
+    scores = categories.map(([label, key]) => [label, Math.round(report.categories[key].score * 100)]);
+    auditDate = report.fetchTime?.slice(0, 10);
   }
 }
 

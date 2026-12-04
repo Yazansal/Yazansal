@@ -13,14 +13,15 @@ on:
 concurrency:
   group: profile-activity
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
-  render:
+  audit:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 8
+    runs-on: windows-latest
+    timeout-minutes: 5
+    outputs:
+      report: ${{ steps.lighthouse.outputs.report }}
     steps:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -28,22 +29,29 @@ jobs:
           package-manager-cache: false
 
       - name: Audit the ACMUN website with Lighthouse
+        id: lighthouse
         continue-on-error: true
-        timeout-minutes: 2
         run: |
-          export CHROME_PATH="$(command -v google-chrome)"
-          log="$RUNNER_TEMP/acmun-lighthouse.log"
-          if ! xvfb-run -a npx --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ \
-            --quiet --chrome-flags='--no-sandbox --disable-dev-shm-usage --disable-renderer-backgrounding' \
-            --max-wait-for-fcp=45000 --max-wait-for-load=65000 \
-            --output=json --output-path="$RUNNER_TEMP/acmun-lighthouse.json" >"$log" 2>&1; then
-            error=$(grep -im1 -E 'runtime error|unable to|error:' "$log" || true)
-            printf '::warning title=Lighthouse audit::%s\n' "${error:-Lighthouse exited before writing its report.}"
-            cat "$log"
-            exit 1
-          fi
-          test -s "$RUNNER_TEMP/acmun-lighthouse.json"
+          $env:CHROME_PATH = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+          $report = Join-Path $env:RUNNER_TEMP 'acmun-lighthouse.json'
+          npx.cmd --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ --quiet '--chrome-flags=--headless' --output=json "--output-path=$report" '--only-categories=performance,accessibility,best-practices,seo'
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $audit = Get-Content -Raw -LiteralPath $report | ConvertFrom-Json
+          $categories = @{}
+          foreach ($key in 'performance', 'accessibility', 'best-practices', 'seo') {
+            $categories[$key] = @{ score = $audit.categories.$key.score }
+          }
+          $result = @{ fetchTime = $audit.fetchTime; categories = $categories } | ConvertTo-Json -Compress -Depth 4
+          "report=$result" >> $env:GITHUB_OUTPUT
 
+  render:
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Generate dashboard cards
@@ -51,7 +59,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
-          LIGHTHOUSE_REPORT: ${{ runner.temp }}/acmun-lighthouse.json
+          LIGHTHOUSE_REPORT: ${{ needs.audit.outputs.report }}
 
       - name: Generate 3D contribution calendars
         uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
