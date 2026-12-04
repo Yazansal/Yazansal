@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="131" viewBox="0 0 720 131" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">ACMUN website quality scores</title>
-<desc id="description">Performance: 87. Accessibility: 100. Best practices: 96. SEO: 90</desc>
+<desc id="description">Performance: 88. Accessibility: 100. Best practices: 96. SEO: 90</desc>
 <rect x="0.5" y="0.5" width="719" height="130" rx="14" fill="#f7f9fc" stroke="#d0dae6"/>
-<text x="90" y="60" text-anchor="middle" font-size="36" font-weight="750" fill="#22688f">87</text><text x="90" y="85" text-anchor="middle" font-size="17" font-weight="650" fill="#18263b">Performance</text>
+<text x="90" y="60" text-anchor="middle" font-size="36" font-weight="750" fill="#22688f">88</text><text x="90" y="85" text-anchor="middle" font-size="17" font-weight="650" fill="#18263b">Performance</text>
 <text x="270" y="60" text-anchor="middle" font-size="36" font-weight="750" fill="#22688f">100</text><text x="270" y="85" text-anchor="middle" font-size="17" font-weight="650" fill="#18263b">Accessibility</text>
 <text x="450" y="60" text-anchor="middle" font-size="36" font-weight="750" fill="#22688f">96</text><text x="450" y="85" text-anchor="middle" font-size="17" font-weight="650" fill="#18263b">Best practices</text>
 <text x="630" y="60" text-anchor="middle" font-size="36" font-weight="750" fill="#22688f">90</text><text x="630" y="85" text-anchor="middle" font-size="17" font-weight="650" fill="#18263b">SEO</text>
