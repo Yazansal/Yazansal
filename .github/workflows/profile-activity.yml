@@ -31,10 +31,17 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         run: |
-          npx --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ \
-            --quiet --chrome-flags='--headless' --output=json \
-            --output-path="$RUNNER_TEMP/acmun-lighthouse.json" \
-            --only-categories=performance,accessibility,best-practices,seo
+          export CHROME_PATH="$(command -v google-chrome)"
+          log="$RUNNER_TEMP/acmun-lighthouse.log"
+          if ! npx --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ \
+            --quiet --chrome-flags='--headless --no-sandbox --disable-dev-shm-usage' \
+            --output=json --output-path="$RUNNER_TEMP/acmun-lighthouse.json" >"$log" 2>&1; then
+            error=$(grep -im1 -E 'runtime error|unable to|error:' "$log" || true)
+            printf '::warning title=Lighthouse audit::%s\n' "${error:-Lighthouse exited before writing its report.}"
+            cat "$log"
+            exit 1
+          fi
+          test -s "$RUNNER_TEMP/acmun-lighthouse.json"
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
