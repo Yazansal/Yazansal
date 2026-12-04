@@ -26,8 +26,8 @@ I’m currently exploring Linux, networking, and embedded systems.
 
 <a href="https://github.com/Yazansal?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard-dark.svg">
-    <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard.svg" alt="GitHub stats and most used languages in original public repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard-dark.svg?v=2">
+    <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard.svg?v=2" alt="GitHub stats and most used languages in original public repositories">
   </picture>
 </a>
 
