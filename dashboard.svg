@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="145" viewBox="0 0 612 145" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">GitHub activity over the past year</title>
+  <desc id="description">36 contributions, 10 active days, 2 days in the longest streak.</desc>
+  <g transform="translate(0 0)">
+    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <path d="M16 21h20" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+    <text x="15" y="63" font-size="37" font-weight="700" fill="#1f2328">36</text>
+    <text x="16" y="94" font-size="18" font-weight="600" fill="#424a53">Contributions</text>
+  </g>
+  <g transform="translate(208 0)">
+    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <path d="M16 21h20" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+    <text x="15" y="63" font-size="37" font-weight="700" fill="#1f2328">10</text>
+    <text x="16" y="94" font-size="18" font-weight="600" fill="#424a53">Active days</text>
+  </g>
+  <g transform="translate(416 0)">
+    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <path d="M16 21h20" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+    <text x="15" y="63" font-size="37" font-weight="700" fill="#1f2328">2</text>
+    <text x="16" y="94" font-size="18" font-weight="600" fill="#424a53">Longest streak</text>
+  </g>
+  <text x="1" y="140" font-size="14" fill="#424a53">Past year · GitHub contribution calendar</text>
+</svg>
