@@ -245,6 +245,7 @@ function habits(theme) {
 }
 
 let scores;
+let auditDate;
 if (LIGHTHOUSE_REPORT) {
   try {
     const report = JSON.parse(await readFile(LIGHTHOUSE_REPORT, 'utf8'));
@@ -254,6 +255,7 @@ if (LIGHTHOUSE_REPORT) {
     ];
     if (!report.runtimeError && categories.every(([, key]) => Number.isFinite(report.categories?.[key]?.score))) {
       scores = categories.map(([label, key]) => [label, Math.round(report.categories[key].score * 100)]);
+      auditDate = report.fetchTime?.slice(0, 10);
     }
   } catch (error) {
     if (error.code !== 'ENOENT') throw error;
@@ -266,7 +268,8 @@ const cards = [
   ['habits', habits],
 ];
 if (scores) {
-  cards.push(['pagespeed', (theme) => summary('ACMUN website quality scores', 'ACMUN · Lighthouse mobile audit · scores out of 100', scores, theme)]);
+  const caption = ['ACMUN', 'Lighthouse mobile audit', 'scores out of 100', auditDate].filter(Boolean).join(' · ');
+  cards.push(['pagespeed', (theme) => summary('ACMUN website quality scores', caption, scores, theme)]);
 }
 
 await mkdir('dist', { recursive: true });

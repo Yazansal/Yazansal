@@ -33,8 +33,9 @@ jobs:
         run: |
           export CHROME_PATH="$(command -v google-chrome)"
           log="$RUNNER_TEMP/acmun-lighthouse.log"
-          if ! npx --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ \
-            --quiet --chrome-flags='--headless --no-sandbox --disable-dev-shm-usage' \
+          if ! xvfb-run -a npx --yes lighthouse@13.7.0 https://yazansal.github.io/acmun/ \
+            --quiet --chrome-flags='--no-sandbox --disable-dev-shm-usage --disable-renderer-backgrounding' \
+            --max-wait-for-fcp=45000 --max-wait-for-load=65000 \
             --output=json --output-path="$RUNNER_TEMP/acmun-lighthouse.json" >"$log" 2>&1; then
             error=$(grep -im1 -E 'runtime error|unable to|error:' "$log" || true)
             printf '::warning title=Lighthouse audit::%s\n' "${error:-Lighthouse exited before writing its report.}"
