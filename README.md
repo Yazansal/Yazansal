@@ -1,29 +1,29 @@
+# Hi, I’m Yazan
 
-# 👋 Hi, I'm Yazan
+**Computer Systems Engineering student** exploring how software and hardware work together. I’m building my foundation in C++ and computer architecture through coursework and hands-on projects.
 
-🎓 **Computer Systems Engineering Student**
-💡 Passionate about technology, problem-solving, and continuous learning.
+| Building skills in | Exploring next |
+| :--- | :--- |
+| C++ · Data structures · Programming fundamentals | Linux · Networking · Embedded systems |
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yazansal&show_icons=true&theme=transparent)
+## Featured project
 
-## 🌱 About Me
+**[ACMUN](https://github.com/Yazansal/acmun)** · A collaborative HTML web project.
 
-I'm a **first-year Computer Systems Engineering student** with a growing interest in **software development and computer architecture**.
-Currently, I’m building my foundation in **C++ programming** and exploring how hardware and software interact to create efficient systems.
+[Browse my public repositories](https://github.com/Yazansal?tab=repositories)
 
-## 🧰 Skills & Interests
+## GitHub dashboard
 
-* **Programming:** Basic knowledge of C++
-* **Areas of Interest:** Computer systems, programming fundamentals, and technology innovation
-* **Soft Skills:** Analytical thinking, adaptability, and curiosity to learn
+<a href="https://github.com/Yazansal?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard-dark.svg">
+    <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/dashboard.svg" alt="Dashboard showing contributions, active days, and longest streak over the past year">
+  </picture>
+</a>
 
-## 🎯 Goals
+### Contribution snake
 
-* Strengthen my understanding of **C++ and data structures**
-* Learn **Linux, networking, and embedded systems** fundamentals
-* Contribute to **open-source projects** in the future
-
-## 📫 Contact
-
-* 📧 salamehyazan72@gmail.com
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/snake-dark.svg">
+  <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/snake.svg" alt="Animated snake moving through my GitHub contribution calendar">
+</picture>
