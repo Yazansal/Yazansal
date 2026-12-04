@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="282" viewBox="0 0 720 282" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">GitHub stats and most used languages</title>
-<desc id="description">Public repos: 5. Stars earned: 1. Forks earned: 0. Followers: 6. Commits: 12. Pull requests: 0. Issues opened: 0. Repos with commits: 3. Go: 32.6%. HTML: 19.9%. PowerShell: 16.8%. Python: 12.9%. C#: 10.5%. Other: 7.3%</desc>
+<desc id="description">Public repos: 5. Stars earned: 1. Forks earned: 0. Followers: 6. Commits: 14. Pull requests: 0. Issues opened: 10. Repos with commits: 3. Go: 32.6%. HTML: 19.9%. PowerShell: 16.8%. Python: 12.9%. C#: 10.5%. Other: 7.3%</desc>
 <rect x="0.5" y="0.5" width="351" height="281" rx="14" fill="#121c2e" stroke="#2c3c54"/>
 <rect x="360.5" y="0.5" width="359" height="281" rx="14" fill="#121c2e" stroke="#2c3c54"/>
 <text x="19" y="32" text-anchor="start" font-size="22" font-weight="700" fill="#f3f6fc">GitHub stats</text>
@@ -9,9 +9,9 @@
 <text x="19" y="94" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Stars earned</text><text x="333" y="94" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">1</text>
 <text x="19" y="119" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Forks earned</text><text x="333" y="119" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
 <text x="19" y="144" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Followers</text><text x="333" y="144" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">6</text>
-<text x="19" y="169" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Commits</text><text x="333" y="169" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">12</text>
+<text x="19" y="169" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Commits</text><text x="333" y="169" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">14</text>
 <text x="19" y="194" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Pull requests</text><text x="333" y="194" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
-<text x="19" y="219" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Issues opened</text><text x="333" y="219" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
+<text x="19" y="219" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Issues opened</text><text x="333" y="219" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">10</text>
 <text x="19" y="244" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Repos with commits</text><text x="333" y="244" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">3</text>
 <rect x="380" y="54" width="104.59535045051587" height="8" fill="#46abc6"/>
 <rect x="484.59535045051587" y="54" width="63.82247174696901" height="8" fill="#8a8ee7"/>
