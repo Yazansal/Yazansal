@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="612" height="145" viewBox="0 0 612 145" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
-  <title id="title">GitHub activity over the past year</title>
-  <desc id="description">36 contributions, 10 active days, 2 days in the longest streak.</desc>
-  <g transform="translate(0 0)">
-    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#161b22" stroke="#30363d"/>
-    <path d="M16 21h20" stroke="#79c0ff" stroke-width="3" stroke-linecap="round"/>
-    <text x="15" y="63" font-size="37" font-weight="700" fill="#f0f6fc">36</text>
-    <text x="16" y="94" font-size="18" font-weight="600" fill="#b1bac4">Contributions</text>
-  </g>
-  <g transform="translate(208 0)">
-    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#161b22" stroke="#30363d"/>
-    <path d="M16 21h20" stroke="#79c0ff" stroke-width="3" stroke-linecap="round"/>
-    <text x="15" y="63" font-size="37" font-weight="700" fill="#f0f6fc">10</text>
-    <text x="16" y="94" font-size="18" font-weight="600" fill="#b1bac4">Active days</text>
-  </g>
-  <g transform="translate(416 0)">
-    <rect x="0.5" y="0.5" width="195" height="117" rx="12" fill="#161b22" stroke="#30363d"/>
-    <path d="M16 21h20" stroke="#79c0ff" stroke-width="3" stroke-linecap="round"/>
-    <text x="15" y="63" font-size="37" font-weight="700" fill="#f0f6fc">2</text>
-    <text x="16" y="94" font-size="18" font-weight="600" fill="#b1bac4">Longest streak</text>
-  </g>
-  <text x="1" y="140" font-size="14" fill="#b1bac4">Past year · GitHub contribution calendar</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="282" viewBox="0 0 720 282" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">GitHub stats and most used languages</title>
+<desc id="description">Public repos: 7. Stars earned: 1. Forks earned: 0. Followers: 6. Commits: 34. Pull requests: 0. Issues opened: 0. Repos with commits: 5. Go: 29.9%. HTML: 26.5%. PowerShell: 15.4%. Python: 11.9%. C#: 9.6%. Other: 6.7%</desc>
+<rect x="0.5" y="0.5" width="351" height="281" rx="14" fill="#121c2e" stroke="#2c3c54"/>
+<rect x="360.5" y="0.5" width="359" height="281" rx="14" fill="#121c2e" stroke="#2c3c54"/>
+<text x="19" y="32" text-anchor="start" font-size="22" font-weight="700" fill="#f3f6fc">GitHub stats</text>
+<text x="380" y="32" text-anchor="start" font-size="22" font-weight="700" fill="#f3f6fc">Most used languages</text>
+<text x="19" y="69" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Public repos</text><text x="333" y="69" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">7</text>
+<text x="19" y="94" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Stars earned</text><text x="333" y="94" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">1</text>
+<text x="19" y="119" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Forks earned</text><text x="333" y="119" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
+<text x="19" y="144" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Followers</text><text x="333" y="144" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">6</text>
+<text x="19" y="169" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Commits</text><text x="333" y="169" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">34</text>
+<text x="19" y="194" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Pull requests</text><text x="333" y="194" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
+<text x="19" y="219" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Issues opened</text><text x="333" y="219" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">0</text>
+<text x="19" y="244" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Repos with commits</text><text x="333" y="244" text-anchor="end" font-size="17" font-weight="700" fill="#f3f6fc">5</text>
+<rect x="380" y="54" width="95.9509019197707" height="8" fill="#46abc6"/>
+<rect x="475.9509019197707" y="54" width="85.07731621827617" height="8" fill="#8a8ee7"/>
+<rect x="561.0282181380469" y="54" width="49.560208972085256" height="8" fill="#dd8b67"/>
+<rect x="610.5884271101321" y="54" width="38.06665548465392" height="8" fill="#4ca691"/>
+<rect x="648.655082594786" y="54" width="30.82102941938221" height="8" fill="#cd9d44"/>
+<rect x="679.4761120141682" y="54" width="21.52388798583173" height="8" fill="#9299aa"/>
+<circle cx="386" cy="82" r="4" fill="#46abc6"/><text x="399" y="87" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Go</text><text x="701" y="87" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">29.9%</text>
+<circle cx="386" cy="111" r="4" fill="#8a8ee7"/><text x="399" y="116" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">HTML</text><text x="701" y="116" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">26.5%</text>
+<circle cx="386" cy="140" r="4" fill="#dd8b67"/><text x="399" y="145" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">PowerShell</text><text x="701" y="145" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">15.4%</text>
+<circle cx="386" cy="169" r="4" fill="#4ca691"/><text x="399" y="174" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Python</text><text x="701" y="174" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">11.9%</text>
+<circle cx="386" cy="198" r="4" fill="#cd9d44"/><text x="399" y="203" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">C#</text><text x="701" y="203" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">9.6%</text>
+<circle cx="386" cy="227" r="4" fill="#9299aa"/><text x="399" y="232" text-anchor="start" font-size="17" font-weight="500" fill="#b7c6dc">Other</text><text x="701" y="232" text-anchor="end" font-size="17" font-weight="650" fill="#f3f6fc">6.7%</text>
+
+<text x="19" y="267" text-anchor="start" font-size="13" font-weight="500" fill="#b7c6dc">Contributions measured over the past year</text>
+<text x="380" y="267" text-anchor="start" font-size="13" font-weight="500" fill="#b7c6dc">By bytes in original public repositories</text>
 </svg>
