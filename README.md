@@ -59,7 +59,7 @@ I’m currently exploring Linux, networking, and embedded systems.
 
 <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fyazansal.github.io%2Facmun%2F">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/pagespeed-dark.svg">
-    <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/pagespeed.svg" alt="ACMUN mobile Lighthouse scores for performance, accessibility, best practices, and SEO">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/pagespeed-dark.svg?v=1">
+    <img width="740" src="https://raw.githubusercontent.com/Yazansal/Yazansal/profile-assets/pagespeed.svg?v=1" alt="ACMUN mobile Lighthouse scores for performance, accessibility, best practices, and SEO">
   </picture>
 </a>
