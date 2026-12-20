@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="282" viewBox="0 0 720 282" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">GitHub stats and most used languages</title>
-<desc id="description">Public repos: 4. Stars earned: 9. Forks earned: 0. Followers: 8. Commits: 54. Pull requests: 3. Issues opened: 10. Repos with commits: 3. TypeScript: 37.6%. HTML: 14.2%. CSS: 13.6%. Python: 11.4%. JavaScript: 10.2%. Other: 13%</desc>
+<desc id="description">Public repos: 4. Stars earned: 10. Forks earned: 0. Followers: 9. Commits: 54. Pull requests: 3. Issues opened: 10. Repos with commits: 3. TypeScript: 37.6%. HTML: 14.2%. CSS: 13.6%. Python: 11.4%. JavaScript: 10.2%. Other: 13%</desc>
 <rect x="0.5" y="0.5" width="351" height="281" rx="14" fill="#f7f9fc" stroke="#d0dae6"/>
 <rect x="360.5" y="0.5" width="359" height="281" rx="14" fill="#f7f9fc" stroke="#d0dae6"/>
 <text x="19" y="32" text-anchor="start" font-size="22" font-weight="700" fill="#18263b">GitHub stats</text>
 <text x="380" y="32" text-anchor="start" font-size="22" font-weight="700" fill="#18263b">Most used languages</text>
 <text x="19" y="69" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Public repos</text><text x="333" y="69" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">4</text>
-<text x="19" y="94" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Stars earned</text><text x="333" y="94" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">9</text>
+<text x="19" y="94" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Stars earned</text><text x="333" y="94" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">10</text>
 <text x="19" y="119" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Forks earned</text><text x="333" y="119" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">0</text>
-<text x="19" y="144" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Followers</text><text x="333" y="144" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">8</text>
+<text x="19" y="144" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Followers</text><text x="333" y="144" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">9</text>
 <text x="19" y="169" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Commits</text><text x="333" y="169" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">54</text>
 <text x="19" y="194" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Pull requests</text><text x="333" y="194" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">3</text>
 <text x="19" y="219" text-anchor="start" font-size="17" font-weight="500" fill="#46566e">Issues opened</text><text x="333" y="219" text-anchor="end" font-size="17" font-weight="700" fill="#18263b">10</text>
